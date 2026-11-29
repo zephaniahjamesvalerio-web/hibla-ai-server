@@ -173,7 +173,7 @@ aboutButton?.addEventListener("click", () => {
             material: "Audio-Biswal/Interaktibong Presentasyon",
             materialType: "video",
 
-            youtube: "https://www.youtube.com/watch?v=Z0ol8rwhMzg",
+            youtube: "https://youtu.be/2o6Ocrj1fIM?si=2Bz3WA35_0rWTlUz",
 
             materialImage: ""
         },
